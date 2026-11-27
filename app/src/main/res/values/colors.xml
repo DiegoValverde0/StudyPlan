@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Base StudyPlan (Doc 03) -->
+    <color name="colorPrimary">#2C3E50</color>
+    <color name="colorPrimaryVariant">#1A252F</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <color name="colorSecondary">#3498DB</color>
+    <color name="colorSecondaryVariant">#2980B9</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+
+    <color name="colorBackground">#F8F9FA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#2C3E50</color>
+    <color name="colorTextSecondary">#6C7A89</color>
+    <color name="colorDivider">#E0E6ED</color>
+
+    <!-- Estados de Sesión -->
+    <color name="statusCompletada">#2ECC71</color>
+    <color name="statusPendiente">#F39C12</color>
+    <color name="statusReprogramada">#9B59B6</color>
+
+    <!-- Colores de tendencia y error -->
+    <color name="colorTendenciaPositiva">#2ECC71</color>
+    <color name="colorTendenciaNegativa">#E74C3C</color>
+    <color name="colorError">#E74C3C</color>
+
+    <!-- Colores semilla de materias -->
+    <color name="materiaMatematicas">#3498DB</color>
+    <color name="materiaFisica">#E67E22</color>
+    <color name="materiaProgramacion">#2ECC71</color>
+</resources>

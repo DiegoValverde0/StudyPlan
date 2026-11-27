@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:minHeight="52dp"
+    android:orientation="horizontal"
+    android:paddingVertical="6dp">
+
+    <ImageView
+        android:id="@+id/ivMateriaIcono"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_badge_circle"
+        android:contentDescription="@null"
+        android:padding="8dp"
+        android:src="@drawable/ic_book"
+        app:tint="@color/white" />
+
+    <TextView
+        android:id="@+id/tvMateriaNombre"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/colorOnSurface"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        tools:text="Matemáticas" />
+
+    <ImageButton
+        android:id="@+id/btnEditarMateria"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/editar_materia"
+        android:src="@drawable/ic_edit"
+        app:tint="@color/colorTextSecondary" />
+
+    <ImageButton
+        android:id="@+id/btnEliminarMateria"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/eliminar"
+        android:src="@drawable/ic_delete"
+        app:tint="@color/colorError" />
+
+</LinearLayout>

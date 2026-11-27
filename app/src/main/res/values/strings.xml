@@ -1,0 +1,125 @@
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:locale="es">
+    <string name="app_name">StudyPlan</string>
+
+    <!-- Navegación inferior (HU-04) -->
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_calendario">Calendario</string>
+    <string name="nav_estadisticas">Estadísticas</string>
+    <string name="nav_mas">Más</string>
+
+    <!-- Autenticación y Perfil (HU-00A / HU-00B / HU-00C) -->
+    <string name="login_titulo">StudyPlan</string>
+    <string name="login_subtitulo">Organiza tu tiempo, sincroniza tu progreso</string>
+    <string name="login_google">Continuar con Google</string>
+    <string name="login_apple">Continuar con Apple / iCloud</string>
+    <string name="login_local">Continuar sin cuenta (Modo Local)</string>
+    <string name="auth_cloud_no_configurado">Inicio con nube aún no configurado. Puedes continuar en Modo Local.</string>
+    <string name="sync_no_configurado">Sincronización en la nube pendiente de configurar Firebase.</string>
+    <string name="sync_ahora">Sincronizar ahora</string>
+    <string name="vincular_cuenta">Vincular cuenta en la nube</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+
+    <!-- Dashboard (HU-01 a HU-03) -->
+    <string name="saludo_usuario">¡Hola, %1$s!</string>
+    <string name="estudiante_local_default">Estudiante</string>
+    <string name="meta_semanal_titulo">Meta semanal</string>
+    <string name="proxima_sesion_titulo">Próxima sesión</string>
+    <string name="sesiones_hoy_titulo">Sesiones de hoy</string>
+    <string name="nueva_sesion">Nueva sesión</string>
+    <string name="empty_sesiones_hoy">No tienes sesiones programadas para hoy</string>
+    <string name="empty_proxima_sesion">Sin próximas sesiones pendientes</string>
+    <string name="hoy_label">Hoy</string>
+    <string name="manana_label">Mañana</string>
+
+    <!-- Registro de Sesión (HU-05 a HU-09) -->
+    <string name="titulo_nueva_sesion">Nueva sesión</string>
+    <string name="titulo_editar_sesion">Editar sesión</string>
+    <string name="label_materia">Materia</string>
+    <string name="label_fecha">Fecha</string>
+    <string name="label_hora_inicio">Hora de inicio</string>
+    <string name="label_hora_fin">Hora de fin</string>
+    <string name="label_estado">Estado de la sesión</string>
+    <string name="label_notas">Notas de estudio (opcional)</string>
+    <string name="hint_notas">Ej. Repasar ejercicios del capítulo 4</string>
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_completada">Completada</string>
+    <string name="estado_reprogramada">Reprogramada</string>
+    <string name="guardar">Guardar</string>
+    <string name="eliminar_sesion">Eliminar sesión</string>
+    <string name="confirmar_eliminar_sesion">¿Deseas eliminar esta sesión de estudio?</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="error_seleccione_materia">Seleccione una materia</string>
+    <string name="error_hora_fin_invalida">La hora de fin debe ser posterior a la de inicio</string>
+
+    <!-- Calendario (HU-10 a HU-12) -->
+    <string name="mes_anterior">Mes anterior</string>
+    <string name="mes_siguiente">Mes siguiente</string>
+    <string name="dia_lun">L</string>
+    <string name="dia_mar">M</string>
+    <string name="dia_mie">X</string>
+    <string name="dia_jue">J</string>
+    <string name="dia_vie">V</string>
+    <string name="dia_sab">S</string>
+    <string name="dia_dom">D</string>
+    <string name="sesiones_del_dia">Sesiones del %1$s</string>
+    <string name="empty_dia_seleccionado">No hay sesiones programadas para este día</string>
+
+    <!-- Estadísticas y Logros (HU-13 a HU-16) -->
+    <string name="resumen_semanal_titulo">Resumen de horas estudiadas</string>
+    <string name="distribucion_materias_titulo">Distribución por materia</string>
+    <string name="filtro_esta_semana">Esta semana</string>
+    <string name="filtro_historico">Histórico</string>
+    <string name="empty_estadisticas_donut">Aún no hay sesiones completadas para mostrar en el gráfico</string>
+    <string name="tendencia_subida">↑ %1$d%% vs. semana anterior</string>
+    <string name="tendencia_bajada">↓ %1$d%% vs. semana anterior</string>
+    <string name="tendencia_estable">0%% vs. semana anterior</string>
+    <string name="categoria_otras">Otras</string>
+    <string name="logro_titulo">¡Excelente trabajo!</string>
+    <string name="logro_mensaje_default">¡Meta semanal alcanzada! ¡Sigue así!</string>
+    <string name="volver_al_inicio">Volver al inicio</string>
+
+    <!-- Perfil, Materias y Metas (HU-00B / HU-00C) -->
+    <string name="proveedor_local">Local</string>
+    <string name="proveedor_google">Google</string>
+    <string name="proveedor_apple">Apple iCloud</string>
+    <string name="modo_local_subtitulo">Cuenta local en este dispositivo</string>
+    <string name="sin_sincronizacion_aun">Sin sincronización en la nube</string>
+    <string name="sincronizado_en">Última sincronización: %1$s</string>
+    <string name="editar_meta_semanal">Editar meta semanal</string>
+    <string name="horas_objetivo_hint">Horas objetivo por semana (ej. 20)</string>
+    <string name="error_meta_invalida">Ingresa una cantidad válida mayor a 0</string>
+    <string name="mis_materias_titulo">Mis materias</string>
+    <string name="nueva_materia">Nueva materia</string>
+    <string name="editar_materia">Editar materia</string>
+    <string name="nombre_materia_hint">Nombre de la materia</string>
+    <string name="color_materia_label">Color identificador</string>
+    <string name="icono_materia_label">Ícono de la materia</string>
+    <string name="error_nombre_materia">Ingresa el nombre de la materia</string>
+    <string name="error_materia_duplicada">Ya existe una materia con ese nombre</string>
+    <string name="error_nombre_perfil">Ingresa un nombre válido</string>
+    <string name="meta_horas_semana_formato">%1$.1f h / semana</string>
+    <string name="sync_completado_ahora">Sincronizado hace un momento</string>
+    <string name="confirmar_eliminar_materia">¿Eliminar "%1$s"? También se eliminarán sus sesiones asociadas.</string>
+    <string name="confirmar_cerrar_sesion_titulo">Cerrar sesión</string>
+    <string name="confirmar_cerrar_sesion_msg">¿Seguro que deseas cerrar sesión? Se limpiarán los datos locales de este perfil.</string>
+    <plurals name="confirmar_cerrar_sesion_pendientes">
+        <item quantity="one">Tienes %1$d registro sin sincronizar en la nube. Si cierras sesión y purgas los datos locales se perderá. ¿Deseas continuar?</item>
+        <item quantity="many">Tienes %1$d registros sin sincronizar en la nube. Si cierras sesión y purgas los datos locales se perderán. ¿Deseas continuar?</item>
+        <item quantity="other">Tienes %1$d registros sin sincronizar en la nube. Si cierras sesión y purgas los datos locales se perderán. ¿Deseas continuar?</item>
+    </plurals>
+    <string name="editar_nombre_perfil">Editar nombre</string>
+
+    <!-- Etiquetas de colores e íconos de materia -->
+    <string name="color_azul">Azul</string>
+    <string name="color_naranja">Naranja</string>
+    <string name="color_verde">Verde</string>
+    <string name="color_purpura">Púrpura</string>
+    <string name="color_rojo">Rojo</string>
+    <string name="color_turquesa">Turquesa</string>
+    <string name="icono_libro">Libro</string>
+    <string name="icono_calculo">Cálculo</string>
+    <string name="icono_ciencia">Ciencia</string>
+    <string name="icono_codigo">Código</string>
+</resources>

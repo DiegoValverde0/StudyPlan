@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="6dp">
+
+    <View
+        android:id="@+id/viewColorLeyenda"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:background="@color/colorSecondary" />
+
+    <TextView
+        android:id="@+id/tvNombreLeyenda"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/colorOnSurface"
+        android:textSize="14sp"
+        tools:text="Matemáticas" />
+
+    <TextView
+        android:id="@+id/tvHorasLeyenda"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/colorTextSecondary"
+        android:textSize="13sp"
+        tools:text="6.0 h" />
+
+    <TextView
+        android:id="@+id/tvPorcentajeLeyenda"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="40dp"
+        android:gravity="end"
+        android:textColor="@color/colorPrimary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="40%" />
+
+</LinearLayout>
